@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="b1a12654cd8c486b8203f585542cb023" Name="Diagram1">
+        <EntityTypeShape EntityType="FlooringCompanyDBModel.Partners" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="FlooringCompanyDBModel.PartnerTypes" Width="1.5" PointX="0.75" PointY="1.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="FlooringCompanyDBModel.Products" Width="1.5" PointX="3" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="FlooringCompanyDBModel.ProductTypes" Width="1.5" PointX="0.75" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="FlooringCompanyDBModel.Sales" Width="1.5" PointX="5.25" PointY="1.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="FlooringCompanyDBModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="4.75" IsExpanded="true" />
+        <AssociationConnector Association="FlooringCompanyDBModel.FK_Partners_PartnerTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="FlooringCompanyDBModel.FK_Sales_Partners" ManuallyRouted="false" />
+        <AssociationConnector Association="FlooringCompanyDBModel.FK_Products_ProductTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="FlooringCompanyDBModel.FK_Sales_Products" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

@@ -1,0 +1,38 @@
+﻿<Page x:Class="DemoExamOld.PartnerSalesPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="История продаж"
+      Background="White">
+
+    <DockPanel>
+
+        <Button Content="Назад"
+                DockPanel.Dock="Top"
+                Margin="10"
+                Padding="8"
+                Background="#67BA80"
+                Foreground="White"
+                Click="Back_Click"/>
+
+        <DataGrid x:Name="SalesGrid"
+                  Margin="10"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True"
+                  Background="#F4E8D3">
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Продукция"
+                                    Binding="{Binding ProductName}"
+                                    Width="*"/>
+
+                <DataGridTextColumn Header="Количество"
+                                    Binding="{Binding Quantity}"
+                                    Width="150"/>
+
+                <DataGridTextColumn Header="Дата продажи"
+                                    Binding="{Binding SaleDate}"
+                                    Width="200"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </DockPanel>
+</Page>

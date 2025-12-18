@@ -1,0 +1,60 @@
+﻿<Page x:Class="DemoExamOld.PartnersPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Список партнёров"
+      Background="White">
+
+    <DockPanel>
+
+        <Button Content="Добавить партнёра"
+                DockPanel.Dock="Top"
+                Margin="10"
+                Padding="8"
+                Background="#67BA80"
+                Foreground="White"
+                Click="AddPartner_Click"/>
+
+        <ScrollViewer>
+            <ItemsControl x:Name="PartnersList">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Border Margin="10"
+                                Padding="15"
+                                Background="#F4E8D3"
+                                BorderThickness="1"
+                                BorderBrush="Gray">
+
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition/>
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+
+                                <StackPanel>
+                                    <TextBlock FontWeight="Bold"
+                                               FontSize="16"
+                                               Text="{Binding Header}"/>
+                                    <TextBlock Text="{Binding Director}"/>
+                                    <TextBlock Text="{Binding Phone}"/>
+                                    <TextBlock Text="{Binding Rating}"/>
+
+                                    <Button Content="История продаж"
+                                            Margin="0,8,0,0"
+                                            Padding="5"
+                                            Click="History_Click"/>
+                                </StackPanel>
+
+                                <TextBlock Grid.Column="1"
+                                           Foreground="#67BA80"
+                                           FontWeight="Bold"
+                                           FontSize="18"
+                                           Text="{Binding Discount}"/>
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+
+    </DockPanel>
+</Page>
